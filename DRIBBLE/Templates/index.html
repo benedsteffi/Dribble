@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dribbble Clone</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff;
+            color: #222;
+        }
+
+        /* Navigation Bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 6%;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ea4c89;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        .signup {
+            background: #ea4c89;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 65px 15px;
+            background: #fff5f8;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .search {
+            padding: 15px;
+            width: 80%;
+            max-width: 450px;
+            border: 1px solid #ddd;
+            border-radius: 30px;
+            outline: none;
+        }
+
+        /* Gallery Section */
+        .shots {
+            padding: 45px 6%;
+        }
+
+        .shots h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            border-radius: 15px;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 3px 12px #00000012;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .details {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        /* Join Section */
+        .join {
+            text-align: center;
+            padding: 65px 15px;
+            background: #fff5f8;
+        }
+
+        .join h2 {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .join p {
+            margin-bottom: 25px;
+        }
+
+        .join button {
+            background: #ea4c89;
+            color: white;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .join button:hover {
+            background: #d63378;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            line-height: 2;
+        }
+
+        /* Responsive Design */
+        @media(max-width: 600px) {
+            nav {
+                justify-content: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+
+        <div class="logo">Dribbble</div>
+
+        <div>
+            <a href="#">Inspiration</a>
+            <a href="#">Find Work</a>
+            <a href="#">Learn Design</a>
+            <a href="#">Go Pro</a>
+        </div>
+
+        <div>
+            <a href="#">Sign In</a>
+            <a href="#" class="signup">Sign Up</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Discover the World's Best Designs</h1>
+
+        <p>
+            Explore creative work from talented designers around the world.
+        </p>
+
+        <input
+            type="text"
+            class="search"
+            placeholder="Search for designs, ideas and inspiration"
+        >
+
+    </section>
+
+
+    <!-- Design Gallery -->
+    <section class="shots">
+
+        <h2>Explore Inspiring Designs</h2>
+
+        <div class="gallery">
+
+            <!-- Template 1 -->
+            <div class="card">
+
+                <img src="https://i.pinimg.com/originals/09/7e/b2/097eb23420adb4e38c11e9f869070874.png"
+                     alt="Web Design">
+
+                <div class="details">
+                    <span>BMW M4 COMPETITION</span>
+                    <span>♥ 50K</span>
+                </div>
+
+            </div>
+
+
+            <!-- Template 2 -->
+            <div class="card">
+
+                <img src="https://i.pinimg.com/736x/46/35/2a/46352a138fc9ecdf5e6accbf90b75cdc.jpg"
+                     alt="UI Design">
+
+                <div class="details">
+                    <span>BMW s1000rr</span>
+                    <span>♥ 58k</span>
+                </div>
+
+            </div>
+
+
+            <!-- Template 3 -->
+            <div class="card">
+
+                <img src="https://i.pinimg.com/736x/8e/cc/0c/8ecc0c97de3632b72da02362e034a8be.jpg"
+                     alt="Mobile Design">
+
+                <div class="details">
+                    <span>Naruto hoodie</span>
+                    <span>♥ 10k</span>
+                </div>
+
+            </div>
+
+
+            <!-- Template 4 -->
+            <div class="card">
+
+                <img src="https://i.pinimg.com/736x/bf/f5/4c/bff54c3168037890e098c8e9b11adbdb.jpg"
+                     alt="Portfolio Design">
+
+                <div class="details">
+                    <span>AOT chain</span>
+                    <span>♥ 5k</span>
+                </div>
+
+            </div>
+
+
+            <!-- Template 5 -->
+            <div class="card">
+
+                <img src="https://i.pinimg.com/736x/58/ad/d1/58add1438924b62614c778f1a05b2957.jpg"
+                     alt="Graphic Design">
+
+                <div class="details">
+                    <span>porsche 911</span>
+                    <span>♥ 50k</span>
+                </div>
+
+            </div>
+
+
+            <!-- Template 6 -->
+            <div class="card">
+
+                <img src="https://i.pinimg.com/736x/1e/74/bd/1e74bde29b57953dfb92b0b77e7c4ccf.jpg"
+                     alt="Creative Design">
+
+                <div class="details">
+                    <span>Tomiyoka Giyu action figure</span>
+                    <span>♥ 2k</span>
+                </div>
+
+            </div>
+
+
+            <!-- Template 7 -->
+            <div class="card">
+
+                <img src="https://i.pinimg.com/736x/bf/c4/0c/bfc40c7966592435c78db39458e8a902.jpg"
+                     alt="Rolls Royce phantom">
+
+                <div class="details">
+                    <span>Website Development</span>
+                    <span>♥ 100k</span>
+                </div>
+
+            </div>
+
+
+            <!-- Template 8 -->
+            <div class="card">
+
+                <img src="https://i.pinimg.com/1200x/f7/cf/6e/f7cf6ea1317b82167b2367da048c8987.jpg"
+                     alt="keychain">
+
+                <div class="details">
+                    <span>Creative Branding</span>
+                    <span>♥ 350</span>
+                </div>
+
+            </div>
+
+
+            <!-- Template 9 -->
+            <div class="card">
+
+                <img src="https://i.pinimg.com/736x/81/aa/e0/81aae09c0a83913857b63799bdc69877.jpg"
+                     alt="Portfolio Website">
+
+                <div class="details">
+                    <span>anime shirts</span>
+                    <span>♥ 420</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Join Section -->
+    <section class="join">
+
+        <h2>Find Your Next Design Inspiration</h2>
+
+        <p>
+            Discover amazing designs and share your creativity with the world.
+        </p>
+
+        <button onclick="alert('Welcome to Dribbble!')">
+            Join Dribbble
+        </button>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>Created by: Steffi</p>
+
+        <p>Register Number: 26017879</p>
+
+        <p>© 2026 Dribbble Clone</p>
+
+    </footer>
+
+</body>
+</html>
+
